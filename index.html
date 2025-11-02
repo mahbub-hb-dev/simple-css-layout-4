@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> My CSS Practice </title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            padding: 10px;
+            background-color: #f1f1f1;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* Header Start From Here */
+        header {
+            background-color: white;
+            padding: 30px;
+        }
+        header .headings {
+            text-align: center;
+        }
+
+        ul {
+            background-color: #333;
+            overflow: hidden;
+            margin: 0;
+            padding: 0;
+            position: sticky;
+            top: 0;
+        }
+        ul a {
+            text-decoration: none;
+            color: white;
+            float: left;
+            display: inline-block;
+            padding: 14px 16px;
+        }
+        ul a:hover {
+            background-color: rgb(103, 96, 96);
+        }
+        /* Header Ends Here */
+
+        .row .card {
+            padding: 10px;
+            background-color: white;
+            margin-top: 20px;
+        }
+        .fake-img {
+            background-color: #aaa;
+            width: 100%;
+            height: 200px;
+            padding: 20px;
+        }
+        .left {
+            width: 75%;
+            float: left;
+        }
+        .right {
+            width: 25%;
+            float: left;
+            background-color: #f1f1f1;
+            padding-left: 20px;
+        }
+        .row::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+        footer {
+            background-color: #ddd;
+            padding: 20px;
+            text-align: center;
+        }
+        span {
+            font-size: 1.2rem;
+        }
+
+        @media screen and (max-width: 900px) {
+            .left {
+                float: none;
+                width: 100%;
+            }
+            .right {
+                float: none;
+                width: 100%;
+                padding-left: 0;
+            }
+        }
+        @media screen and (max-width: 550px) {
+            ul {
+                background-color: transparent;
+                position: static;
+            }
+            ul a {
+                display: block;
+                width: 100%;
+                text-align: center;
+                margin-top: 1px;
+                border-radius: 10px;
+                background-color: black;
+                color: white;
+            }
+            h1,h2,h3,h5 {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="headings">
+            <h1> Md. Mahbub Hassan </h1>
+            <p> I am a web developer </p>
+        </div>
+    </header>
+
+        <ul>
+            <a href="#"> Home </a>
+            <a href="#"> Tutorial </a>
+            <a href="#"> Contact </a>
+            <a href="#"> About </a>
+        </ul>
+
+    <div class="row">
+
+        <div class="left">
+            <div class="card">
+                <h2> Title Heading </h2>
+                <h5> Title description, Dec 7, 2022 </h5>
+                <div class="fake-img">
+                     Image 
+                </div>
+                <p> Some Text... </p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam dolores delectus reiciendis dolorem provident sequi sed porro quidem culpa commodi incidunt aspernatur ipsa veritatis, voluptatem dolor voluptatibus enim. Quia vero asperiores iusto assumenda necessitatibus tenetur quibusdam quo, magni exercitationem corporis illo fugit impedit nam aliquam fugiat laborum ipsum nostrum? Esse laborum asperiores aut aperiam dolor alias vel excepturi quia ex voluptatem dolorum molestiae commodi cumque possimus quasi, eius eveniet et! Unde enim a necessitatibus magnam, deleniti exercitationem dolore repellendus veniam quos.</p>
+            </div>
+            <div class="card">
+                <h2> Title Heading </h2>
+                <h5> Title description, Dec 7, 2022 </h5>
+                <div class="fake-img">
+                    Image
+                </div>
+                <p> Some Text... </p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam dolores delectus reiciendis dolorem provident sequi sed porro quidem culpa commodi incidunt aspernatur ipsa veritatis, voluptatem dolor voluptatibus enim. Quia vero asperiores iusto assumenda necessitatibus tenetur quibusdam quo, magni exercitationem corporis illo fugit impedit nam aliquam fugiat laborum ipsum nostrum? Esse laborum asperiores aut aperiam dolor alias vel excepturi quia ex voluptatem dolorum molestiae commodi cumque possimus quasi, eius eveniet et! Unde enim a necessitatibus magnam, deleniti exercitationem dolore repellendus veniam quos.</p>
+            </div>
+            
+        </div>
+
+
+        <div class="right">
+            <div class="card">
+                <h2> About Me </h2>
+                <div class="fake-img">
+                    Image
+                </div>
+                <p> Porom korunamoy o oshim doyalu Allahar name shuru koritesi jini amader srostha </p>
+            </div>
+            <div class="card">
+                <h2> Popular Post </h2>
+                <div class="fake-img">
+                    Image 
+                </div>
+            </div>
+            <div class="card">
+                <h3> Some Text </h3>
+                <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis, optio voluptatum. Mollitia iure quidem molestias quam minima quis enim temporibus quae repudiandae sapiente est consectetur itaque maxime a, iste odit voluptatibus alias tenetur commodi perferendis maiores aliquam! At, amet nemo. </p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <h1> This is Footer </h1>
+        <p> Developed by <span>&copy;</span> Md. Mahbub Hassan Belal </p>
+    </footer>
+
+</body>
+</html>
